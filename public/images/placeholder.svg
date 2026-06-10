@@ -1,0 +1,7 @@
+<svg width="1600" height="1100" viewBox="0 0 1600 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1100" fill="#e8dfd2"/>
+  <rect x="110" y="110" width="1380" height="880" fill="#f5f0e8" stroke="#c7bcad" stroke-width="2"/>
+  <path d="M240 760L520 420L770 625L970 360L1340 760H240Z" fill="#d5c8b8"/>
+  <circle cx="1160" cy="310" r="74" fill="#c8b9a7"/>
+  <text x="800" y="910" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" letter-spacing="8" fill="#6e6256">IMAGE PLACEHOLDER</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg width="1600" height="1100" viewBox="0 0 1600 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1100" fill="#f0eadf"/>
+  <rect x="90" y="90" width="1420" height="920" rx="0" fill="#f8f4ed" stroke="#d0c4b4" stroke-width="2"/>
+  <line x1="190" y1="210" x2="1410" y2="210" stroke="#c6b9a9" stroke-width="2"/>
+  <line x1="190" y1="320" x2="1410" y2="320" stroke="#ddd2c5" stroke-width="1"/>
+  <line x1="190" y1="430" x2="1410" y2="430" stroke="#ddd2c5" stroke-width="1"/>
+  <line x1="190" y1="540" x2="1410" y2="540" stroke="#ddd2c5" stroke-width="1"/>
+  <rect x="265" y="650" width="360" height="210" fill="#ded2c2"/>
+  <rect x="675" y="650" width="260" height="210" fill="#cabba7"/>
+  <rect x="985" y="650" width="350" height="210" fill="#e5d9ca"/>
+  <text x="800" y="510" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" letter-spacing="7" fill="#3d3934">LIBRARY RENOVATION / CONCEPT-01</text>
+  <text x="800" y="575" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" letter-spacing="4" fill="#8a7d70">ARCHITECTURE ARCHIVE SAMPLE</text>
+</svg>
